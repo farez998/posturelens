@@ -1,0 +1,24 @@
+title: Long DNS Query Names Possible Tunneling
+id: 6f5e4d3c-2b1a-4c9d-8e7f-0a1b2c3d4e5f
+status: experimental
+logsource:
+  category: dns
+detection:
+  selection:
+    query|re: '^[a-z0-9]{50,}\.'
+  condition: selection
+level: medium
+tags:
+  - attack.command_and_control
+  - attack.t1071.004
+---
+title: Rare Domain Contacted By Server
+id: 0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e
+status: experimental
+logsource:
+  category: proxy
+detection:
+  selection:
+    c-uri|contains: '/'
+  condition: selection
+level: low

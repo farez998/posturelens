@@ -1,0 +1,13 @@
+title: Suspicious LSASS Process Access
+id: 0d894093-71bc-43c3-8c4d-ecfa28dcb3fe
+status: stable
+logsource:
+  category: process_access
+  product: windows
+detection:
+  selection:
+    TargetImage|endswith: '\lsass.exe'
+    GrantedAccess: ['0x1010', '0x1410', '0x147a']
+  condition: selection
+level: high
+tags: [attack.credential_access, attack.t1003.001]

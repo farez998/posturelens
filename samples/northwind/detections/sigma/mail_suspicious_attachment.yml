@@ -1,0 +1,16 @@
+title: Macro-Enabled Office Attachment Delivered
+id: 9a1d5a17-6a0f-4b44-8a07-3c3f3c9e6c51
+status: experimental
+logsource:
+  product: m365
+  service: exchange
+detection:
+  selection:
+    AttachmentExtension:
+      - docm
+      - xlsm
+  condition: selection
+level: medium
+tags:
+  - attack.initial_access
+  - attack.t1566.001

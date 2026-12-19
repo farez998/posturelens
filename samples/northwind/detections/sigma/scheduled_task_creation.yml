@@ -1,0 +1,18 @@
+title: Scheduled Task Created From Temp Directory
+id: 2e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b
+status: test
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    Image|endswith: '\schtasks.exe'
+    CommandLine|contains|all:
+      - '/create'
+      - '\Temp\'
+  condition: selection
+level: high
+tags:
+  - attack.execution
+  - attack.persistence
+  - attack.t1053.005

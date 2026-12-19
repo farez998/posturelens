@@ -1,0 +1,14 @@
+title: Registry Run Key Persistence
+id: 8a1b0c3e-0f7c-4d7e-a8a0-6f8f2f5f3d11
+status: stable
+logsource:
+  category: registry_set
+  product: windows
+detection:
+  selection:
+    TargetObject|contains: '\Software\Microsoft\Windows\CurrentVersion\Run'
+  condition: selection
+level: medium
+tags:
+  - attack.persistence
+  - attack.t1547.001

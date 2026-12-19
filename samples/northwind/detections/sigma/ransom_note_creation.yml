@@ -1,0 +1,16 @@
+title: Ransom Note File Creation
+id: 4d3c2b1a-0f9e-4d8c-b7a6-5f4e3d2c1b0a
+status: deprecated
+logsource:
+  category: file_event
+  product: windows
+detection:
+  selection:
+    TargetFilename|endswith:
+      - '\README_RESTORE.txt'
+      - '\HOW_TO_DECRYPT.html'
+  condition: selection
+level: critical
+tags:
+  - attack.impact
+  - attack.t1486
