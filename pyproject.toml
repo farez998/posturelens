@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "posturelens"
+version = "0.1.0"
+description = "Automated security posture assessment mapped to NIST CSF 2.0, PCI DSS v4.0 and CIS Controls v8"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Fares Islam" }]
+
+[project.scripts]
+posturelens = "posturelens.cli:main"
+
+[tool.setuptools]
+packages = ["posturelens", "posturelens.analyzers"]
