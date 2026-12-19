@@ -1,0 +1,5 @@
+id,name,enabled,action,from_zone,to_zone,src,dst,service,logging,hit_count
+10,branch-web-out,true,accept,inside,outside,10.20.0.0/16,any,tcp/80;tcp/443,true,442101
+20,atm-mgmt-telnet,true,accept,outside,inside,any,10.20.1.1,tcp/23,true,58
+30,branch-dns,true,accept,inside,outside,10.20.0.53,any,udp/53,true,90211
+40,deny-all,true,deny,any,any,any,any,any,true,12044

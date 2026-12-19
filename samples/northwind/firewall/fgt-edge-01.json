@@ -1,0 +1,51 @@
+{
+  "device": "fgt-edge-01",
+  "vendor": "FortiGate (sanitised export, synthetic data)",
+  "addresses": {
+    "dmz-web": ["172.16.10.10/32", "172.16.10.11/32"],
+    "dmz-mysql": ["172.16.10.20/32"],
+    "sftp-gw": ["172.16.10.30/32"],
+    "corp-lan": ["10.10.0.0/16"],
+    "jump-hosts": ["10.10.200.5/32"],
+    "cde-db": ["10.50.5.10/32", "10.50.5.11/32"],
+    "partner-acme": ["198.51.100.25/32"],
+    "legacy-range": ["10.0.0.0/8"],
+    "internal-dns": ["10.10.1.53/32", "10.10.1.54/32"]
+  },
+  "services": {
+    "HTTP": "tcp/80",
+    "HTTPS": "tcp/443",
+    "WEB": ["HTTP", "HTTPS"],
+    "RDP": "tcp/3389",
+    "MSSQL": "tcp/1433",
+    "MYSQL": "tcp/3306",
+    "SSH": "tcp/22",
+    "DNS": ["udp/53", "tcp/53"]
+  },
+  "rules": [
+    {"id": 1, "name": "inbound-web", "srcintf": "wan1", "dstintf": "dmz", "srcaddr": "all", "dstaddr": "dmz-web",
+     "service": "WEB", "action": "accept", "logtraffic": "all", "status": "enable", "hit_count": 1482211},
+    {"id": 2, "name": "inbound-https-old", "srcintf": "wan1", "dstintf": "dmz", "srcaddr": "all", "dstaddr": "dmz-web",
+     "service": "HTTPS", "action": "accept", "logtraffic": "all", "status": "enable", "hit_count": 0},
+    {"id": 3, "name": "vendor-rdp-support", "srcintf": "wan1", "dstintf": "lan", "srcaddr": "all", "dstaddr": "jump-hosts",
+     "service": "RDP", "action": "accept", "logtraffic": "disable", "status": "enable", "hit_count": 3121},
+    {"id": 4, "name": "app-to-cde-db", "srcintf": "lan", "dstintf": "cde", "srcaddr": "corp-lan", "dstaddr": "cde-db",
+     "service": "MSSQL", "action": "accept", "logtraffic": "all", "status": "enable", "hit_count": 88412},
+    {"id": 5, "name": "block-jump-to-cde", "srcintf": "lan", "dstintf": "cde", "srcaddr": "jump-hosts", "dstaddr": "cde-db",
+     "service": "MSSQL", "action": "deny", "logtraffic": "all", "status": "enable", "hit_count": 0},
+    {"id": 6, "name": "legacy-outbound", "srcintf": "lan", "dstintf": "wan1", "srcaddr": "legacy-range", "dstaddr": "all",
+     "service": "ALL", "action": "accept", "logtraffic": "all", "status": "enable", "hit_count": 9921145},
+    {"id": 7, "name": "partner-sftp", "srcintf": "wan1", "dstintf": "dmz", "srcaddr": "partner-acme", "dstaddr": "sftp-gw",
+     "service": "SSH", "action": "accept", "logtraffic": "all", "status": "enable", "hit_count": 412},
+    {"id": 8, "name": "temp-allow-migration", "srcintf": "any", "dstintf": "any", "srcaddr": "all", "dstaddr": "all",
+     "service": "ALL", "action": "accept", "logtraffic": "disable", "status": "enable", "hit_count": 15},
+    {"id": 9, "name": "reporting-db-external", "srcintf": "wan1", "dstintf": "dmz", "srcaddr": "all", "dstaddr": "dmz-mysql",
+     "service": "MYSQL", "action": "accept", "logtraffic": "all", "status": "enable", "hit_count": 77},
+    {"id": 10, "name": "dns-outbound", "srcintf": "lan", "dstintf": "wan1", "srcaddr": "internal-dns", "dstaddr": "all",
+     "service": "DNS", "action": "accept", "logtraffic": "all", "status": "enable", "hit_count": 5520331},
+    {"id": 11, "name": "old-ftp", "srcintf": "wan1", "dstintf": "dmz", "srcaddr": "all", "dstaddr": "sftp-gw",
+     "service": "tcp/21", "action": "accept", "logtraffic": "all", "status": "disable", "hit_count": 0},
+    {"id": 12, "name": "deny-all", "srcintf": "any", "dstintf": "any", "srcaddr": "all", "dstaddr": "all",
+     "service": "ALL", "action": "deny", "logtraffic": "all", "status": "enable", "hit_count": 210334}
+  ]
+}
