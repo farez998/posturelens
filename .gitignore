@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+out/
+# never commit real client evidence
+evidence/
+clients/
