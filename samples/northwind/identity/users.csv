@@ -1,0 +1,24 @@
+username,display_name,enabled,mfa_enabled,last_logon,password_never_expires,account_type,groups,interactive_logon
+a.chen,Alice Chen,true,true,2026-11-29,false,admin,Domain Admins;IT-Ops,true
+b.osei,Ben Osei,true,false,2026-11-28,false,admin,Domain Admins;Enterprise Admins,true
+c.ramirez,Carla Ramirez,true,true,2026-11-30,false,admin,Domain Admins,true
+d.kowalski,Dan Kowalski,true,false,2026-06-02,false,admin,Domain Admins,true
+e.nguyen,Emma Nguyen,true,true,2026-11-27,false,admin,Domain Admins;Security-Admins,true
+f.haddad,Farid Haddad,true,true,2026-11-25,false,admin,Domain Admins,true
+g.li,Grace Li,true,true,2026-11-30,false,user,Finance;Payments-Initiate,true
+h.patel,Hiro Patel,true,false,2026-11-30,false,user,Finance,true
+i.dubois,Isabelle Dubois,true,true,2026-11-29,false,user,Treasury;Payments-Approve,true
+j.martin,James Martin,true,true,2026-11-30,false,user,Finance;Payments-Initiate;Payments-Approve,true
+k.okafor,Kemi Okafor,true,false,2026-11-26,true,user,Marketing,true
+l.svensson,Lars Svensson,true,true,2026-07-14,false,user,Sales,true
+m.rossi,Marta Rossi,true,true,2026-11-24,false,user,HR,true
+n.tanaka,Noah Tanaka,true,false,2026-11-30,false,user,Engineering,true
+o.brien,Olivia O'Brien,true,true,,false,user,Engineering,true
+p.singh,Priya Singh,false,false,2025-12-01,false,user,Sales,true
+q.adams,Quinn Adams,true,true,2026-11-30,false,user,Security-Admins,true
+r.moreau,Rene Moreau,true,true,2026-11-30,false,user,Change-Request,true
+s.yilmaz,Selin Yilmaz,true,true,2026-11-29,false,user,Change-Approve,true
+svc-backup,Backup service,true,false,2026-11-30,true,service,Backup Operators,true
+svc-sql,SQL service,true,false,2026-11-30,true,service,SQL-Servers,false
+svc-scan,Vulnerability scanner,true,false,2026-11-30,false,service,Domain Admins,false
+svc-web,Web app pool,true,false,2026-11-30,false,service,Web-Servers,false

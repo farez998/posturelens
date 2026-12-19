@@ -1,0 +1,52 @@
+{
+  "account": "aws:111122223333 (synthetic)",
+  "principals": [
+    {
+      "arn": "arn:aws:iam::111122223333:user/legacy-deployer",
+      "type": "user",
+      "policies": [
+        {"name": "AdministratorAccess", "document": {"Version": "2012-10-17",
+          "Statement": [{"Effect": "Allow", "Action": "*", "Resource": "*"}]}}
+      ]
+    },
+    {
+      "arn": "arn:aws:iam::111122223333:role/ci-deploy",
+      "type": "role",
+      "policies": [
+        {"name": "ci-deploy-inline", "document": {"Version": "2012-10-17", "Statement": [
+          {"Effect": "Allow", "Action": ["ec2:RunInstances", "ec2:Describe*"], "Resource": "*"},
+          {"Effect": "Allow", "Action": "iam:PassRole", "Resource": "*"},
+          {"Effect": "Allow", "Action": "s3:*", "Resource": "*"}
+        ]}}
+      ]
+    },
+    {
+      "arn": "arn:aws:iam::111122223333:role/lambda-ops",
+      "type": "role",
+      "policies": [
+        {"name": "lambda-ops", "document": {"Version": "2012-10-17", "Statement": {
+          "Effect": "Allow", "Action": ["lambda:UpdateFunctionCode", "lambda:GetFunction"],
+          "Resource": "arn:aws:lambda:ca-central-1:111122223333:function:*"}}}
+      ]
+    },
+    {
+      "arn": "arn:aws:iam::111122223333:group/devops",
+      "type": "group",
+      "policies": [
+        {"name": "devops-iam", "document": {"Version": "2012-10-17", "Statement": [
+          {"Effect": "Allow", "Action": "iam:*", "Resource": "*"}
+        ]}}
+      ]
+    },
+    {
+      "arn": "arn:aws:iam::111122223333:role/data-analyst",
+      "type": "role",
+      "policies": [
+        {"name": "read-reports", "document": {"Version": "2012-10-17", "Statement": [
+          {"Effect": "Allow", "Action": ["s3:GetObject", "s3:ListBucket"],
+           "Resource": ["arn:aws:s3:::nw-reports", "arn:aws:s3:::nw-reports/*"]}
+        ]}}
+      ]
+    }
+  ]
+}
