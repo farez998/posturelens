@@ -1,0 +1,3428 @@
+{
+  "tool": "PostureLens 0.1.0",
+  "client": "Northwind Financial (synthetic)",
+  "as_of": "2026-11-30",
+  "scope": "Edge and branch firewalls, Active Directory, AWS production account, SIEM detections and log sources",
+  "assessor": "PostureLens sample engagement",
+  "profile": "ransomware",
+  "analyzers": {
+    "firewall": {
+      "rule_bases": 2,
+      "rules": 16
+    },
+    "identity": {
+      "accounts": 23,
+      "aws_principals": 5
+    },
+    "detection": {
+      "rules": 16,
+      "enabled_rules": 14,
+      "coverage_ratio": 0.22388059701492538,
+      "covered": [
+        "T1003.001",
+        "T1021.001",
+        "T1027",
+        "T1046",
+        "T1053.005",
+        "T1059.001",
+        "T1071.004",
+        "T1078",
+        "T1078.004",
+        "T1105",
+        "T1110",
+        "T1190",
+        "T1547.001",
+        "T1558.003",
+        "T1566"
+      ],
+      "per_tactic": {
+        "TA0001": {
+          "total": 7,
+          "covered": 4,
+          "ratio": 0.5714285714285714
+        },
+        "TA0002": {
+          "total": 6,
+          "covered": 2,
+          "ratio": 0.3333333333333333
+        },
+        "TA0003": {
+          "total": 6,
+          "covered": 1,
+          "ratio": 0.16666666666666666
+        },
+        "TA0004": {
+          "total": 4,
+          "covered": 0,
+          "ratio": 0.0
+        },
+        "TA0005": {
+          "total": 7,
+          "covered": 1,
+          "ratio": 0.14285714285714285
+        },
+        "TA0006": {
+          "total": 6,
+          "covered": 3,
+          "ratio": 0.5
+        },
+        "TA0007": {
+          "total": 6,
+          "covered": 1,
+          "ratio": 0.16666666666666666
+        },
+        "TA0008": {
+          "total": 5,
+          "covered": 1,
+          "ratio": 0.2
+        },
+        "TA0009": {
+          "total": 5,
+          "covered": 0,
+          "ratio": 0.0
+        },
+        "TA0011": {
+          "total": 5,
+          "covered": 2,
+          "ratio": 0.4
+        },
+        "TA0010": {
+          "total": 4,
+          "covered": 0,
+          "ratio": 0.0
+        },
+        "TA0040": {
+          "total": 6,
+          "covered": 0,
+          "ratio": 0.0
+        }
+      },
+      "profile": "ransomware",
+      "profile_name": "Human-operated ransomware",
+      "profile_techniques": [
+        "T1566",
+        "T1190",
+        "T1133",
+        "T1078",
+        "T1059.001",
+        "T1047",
+        "T1053.005",
+        "T1569.002",
+        "T1547.001",
+        "T1562.001",
+        "T1070.001",
+        "T1003.001",
+        "T1558.003",
+        "T1087.002",
+        "T1482",
+        "T1021.001",
+        "T1021.002",
+        "T1570",
+        "T1219",
+        "T1105",
+        "T1567.002",
+        "T1486",
+        "T1490",
+        "T1489"
+      ],
+      "disabled_techniques": [
+        "T1486",
+        "T1490"
+      ]
+    },
+    "logsources": {
+      "sources": 10
+    }
+  },
+  "not_assessed": [],
+  "scores": {
+    "overall": 44.2,
+    "overall_tier": "Defined",
+    "functions": {
+      "GV": {
+        "name": "Govern",
+        "score": 3.97,
+        "tier": "Managed",
+        "assessed_categories": 1
+      },
+      "ID": {
+        "name": "Identify",
+        "score": 2.99,
+        "tier": "Defined",
+        "assessed_categories": 2
+      },
+      "PR": {
+        "name": "Protect",
+        "score": 1.18,
+        "tier": "Developing",
+        "assessed_categories": 3
+      },
+      "DE": {
+        "name": "Detect",
+        "score": 0.7,
+        "tier": "Initial",
+        "assessed_categories": 2
+      },
+      "RS": {
+        "name": "Respond",
+        "score": null,
+        "tier": "Not assessed",
+        "assessed_categories": 0
+      },
+      "RC": {
+        "name": "Recover",
+        "score": null,
+        "tier": "Not assessed",
+        "assessed_categories": 0
+      }
+    },
+    "categories": {
+      "GV.OC": {
+        "name": "Organizational Context",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "GV.RM": {
+        "name": "Risk Management Strategy",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "GV.RR": {
+        "name": "Roles, Responsibilities, and Authorities",
+        "score": 3.97,
+        "tier": "Managed",
+        "penalty": 2.0,
+        "assessed": true
+      },
+      "GV.PO": {
+        "name": "Policy",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "GV.OV": {
+        "name": "Oversight",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "GV.SC": {
+        "name": "Cybersecurity Supply Chain Risk Management",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "ID.AM": {
+        "name": "Asset Management",
+        "score": 3.54,
+        "tier": "Managed",
+        "penalty": 3.0,
+        "assessed": true
+      },
+      "ID.RA": {
+        "name": "Risk Assessment",
+        "score": 2.43,
+        "tier": "Defined",
+        "penalty": 6.25,
+        "assessed": true
+      },
+      "ID.IM": {
+        "name": "Improvement",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "PR.AA": {
+        "name": "Identity Management, Authentication, and Access Control",
+        "score": 0.72,
+        "tier": "Initial",
+        "penalty": 16.75,
+        "assessed": true
+      },
+      "PR.AT": {
+        "name": "Awareness and Training",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "PR.DS": {
+        "name": "Data Security",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "PR.PS": {
+        "name": "Platform Security",
+        "score": 1.32,
+        "tier": "Developing",
+        "penalty": 11.5,
+        "assessed": true
+      },
+      "PR.IR": {
+        "name": "Technology Infrastructure Resilience",
+        "score": 1.49,
+        "tier": "Developing",
+        "penalty": 10.5,
+        "assessed": true
+      },
+      "DE.CM": {
+        "name": "Continuous Monitoring",
+        "score": 0.54,
+        "tier": "Initial",
+        "penalty": 19.25,
+        "assessed": true
+      },
+      "DE.AE": {
+        "name": "Adverse Event Analysis",
+        "score": 0.86,
+        "tier": "Initial",
+        "penalty": 15.25,
+        "assessed": true
+      },
+      "RS.MA": {
+        "name": "Incident Management",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "RS.AN": {
+        "name": "Incident Analysis",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "RS.CO": {
+        "name": "Incident Response Reporting and Communication",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "RS.MI": {
+        "name": "Incident Mitigation",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "RC.RP": {
+        "name": "Incident Recovery Plan Execution",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      },
+      "RC.CO": {
+        "name": "Incident Recovery Communication",
+        "score": null,
+        "tier": "Not assessed",
+        "penalty": 0.0,
+        "assessed": false
+      }
+    },
+    "pci": {
+      "1": {
+        "name": "Install and Maintain Network Security Controls",
+        "score": 28.1,
+        "assessed": true
+      },
+      "2": {
+        "name": "Apply Secure Configurations to All System Components",
+        "score": 100.0,
+        "assessed": true
+      },
+      "3": {
+        "name": "Protect Stored Account Data",
+        "score": null,
+        "assessed": false
+      },
+      "4": {
+        "name": "Protect Cardholder Data with Strong Cryptography During Transmission Over Open, Public Networks",
+        "score": null,
+        "assessed": false
+      },
+      "5": {
+        "name": "Protect All Systems and Networks from Malicious Software",
+        "score": null,
+        "assessed": false
+      },
+      "6": {
+        "name": "Develop and Maintain Secure Systems and Software",
+        "score": null,
+        "assessed": false
+      },
+      "7": {
+        "name": "Restrict Access to System Components and Cardholder Data by Business Need to Know",
+        "score": 31.5,
+        "assessed": true
+      },
+      "8": {
+        "name": "Identify Users and Authenticate Access to System Components",
+        "score": 36.4,
+        "assessed": true
+      },
+      "9": {
+        "name": "Restrict Physical Access to Cardholder Data",
+        "score": null,
+        "assessed": false
+      },
+      "10": {
+        "name": "Log and Monitor All Access to System Components and Cardholder Data",
+        "score": 10.8,
+        "assessed": true
+      },
+      "11": {
+        "name": "Test Security of Systems and Networks Regularly",
+        "score": 17.2,
+        "assessed": true
+      },
+      "12": {
+        "name": "Support Information Security with Organizational Policies and Programs",
+        "score": null,
+        "assessed": false
+      }
+    },
+    "cis": {
+      "1": {
+        "name": "Inventory and Control of Enterprise Assets",
+        "score": null,
+        "assessed": false
+      },
+      "2": {
+        "name": "Inventory and Control of Software Assets",
+        "score": null,
+        "assessed": false
+      },
+      "3": {
+        "name": "Data Protection",
+        "score": null,
+        "assessed": false
+      },
+      "4": {
+        "name": "Secure Configuration of Enterprise Assets and Software",
+        "score": 29.7,
+        "assessed": true
+      },
+      "5": {
+        "name": "Account Management",
+        "score": 45.9,
+        "assessed": true
+      },
+      "6": {
+        "name": "Access Control Management",
+        "score": 22.3,
+        "assessed": true
+      },
+      "7": {
+        "name": "Continuous Vulnerability Management",
+        "score": null,
+        "assessed": false
+      },
+      "8": {
+        "name": "Audit Log Management",
+        "score": 10.8,
+        "assessed": true
+      },
+      "9": {
+        "name": "Email and Web Browser Protections",
+        "score": null,
+        "assessed": false
+      },
+      "10": {
+        "name": "Malware Defenses",
+        "score": null,
+        "assessed": false
+      },
+      "11": {
+        "name": "Data Recovery",
+        "score": null,
+        "assessed": false
+      },
+      "12": {
+        "name": "Network Infrastructure Management",
+        "score": 29.7,
+        "assessed": true
+      },
+      "13": {
+        "name": "Network Monitoring and Defense",
+        "score": 7.4,
+        "assessed": true
+      },
+      "14": {
+        "name": "Security Awareness and Skills Training",
+        "score": null,
+        "assessed": false
+      },
+      "15": {
+        "name": "Service Provider Management",
+        "score": null,
+        "assessed": false
+      },
+      "16": {
+        "name": "Application Software Security",
+        "score": null,
+        "assessed": false
+      },
+      "17": {
+        "name": "Incident Response Management",
+        "score": null,
+        "assessed": false
+      },
+      "18": {
+        "name": "Penetration Testing",
+        "score": null,
+        "assessed": false
+      }
+    }
+  },
+  "risk_register": [
+    {
+      "risk_id": "R-FW-002",
+      "finding_id": "FW-002",
+      "title": "High-risk services reachable from the internet: RDP",
+      "likelihood": 5,
+      "impact": 5,
+      "inherent_risk": 25,
+      "rating": "critical",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers.",
+      "nist_csf": "PR.IR; PR.PS; ID.RA",
+      "pci_dss": "1",
+      "cis": "4; 12; 13"
+    },
+    {
+      "risk_id": "R-FW-006",
+      "finding_id": "FW-006",
+      "title": "Permit-any rule (any source, any destination, any service)",
+      "likelihood": 5,
+      "impact": 5,
+      "inherent_risk": 25,
+      "rating": "critical",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Replace with explicit allow rules for required flows and end the policy with an explicit deny-all with logging.",
+      "nist_csf": "PR.IR; PR.PS",
+      "pci_dss": "1",
+      "cis": "4; 12"
+    },
+    {
+      "risk_id": "R-FW-008",
+      "finding_id": "FW-008",
+      "title": "High-risk services reachable from the internet: MySQL",
+      "likelihood": 5,
+      "impact": 5,
+      "inherent_risk": 25,
+      "rating": "critical",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers.",
+      "nist_csf": "PR.IR; PR.PS; ID.RA",
+      "pci_dss": "1",
+      "cis": "4; 12; 13"
+    },
+    {
+      "risk_id": "R-FW-001",
+      "finding_id": "FW-001",
+      "title": "High-risk services reachable from the internet: Telnet",
+      "likelihood": 5,
+      "impact": 4,
+      "inherent_risk": 20,
+      "rating": "critical",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers.",
+      "nist_csf": "PR.IR; PR.PS; ID.RA",
+      "pci_dss": "1",
+      "cis": "4; 12; 13"
+    },
+    {
+      "risk_id": "R-IAM-008",
+      "finding_id": "IAM-008",
+      "title": "Privileged accounts without MFA",
+      "likelihood": 4,
+      "impact": 5,
+      "inherent_risk": 20,
+      "rating": "critical",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Enforce phishing-resistant MFA (FIDO2 or certificate-based) for every privileged account through Conditional Access.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "8",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-IAM-013",
+      "finding_id": "IAM-013",
+      "title": "AWS principal with full administrator wildcard (Action * on Resource *)",
+      "likelihood": 4,
+      "impact": 5,
+      "inherent_risk": 20,
+      "rating": "critical",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Replace with least-privilege policies generated from CloudTrail activity (IAM Access Analyzer) and reserve admin for a break-glass role with MFA.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "7",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-LOG-001",
+      "finding_id": "LOG-001",
+      "title": "Critical log source not onboarded: DNS query logs",
+      "likelihood": 4,
+      "impact": 4,
+      "inherent_risk": 16,
+      "rating": "high",
+      "owner": "Security Operations (SIEM Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Onboard dns query logs to the SIEM, set retention to at least 12 months (PCI DSS 10.5.1) and add a feed-health alert.",
+      "nist_csf": "DE.CM; ID.AM",
+      "pci_dss": "10",
+      "cis": "8"
+    },
+    {
+      "risk_id": "R-IAM-004",
+      "finding_id": "IAM-004",
+      "title": "Service account is a member of a privileged group",
+      "likelihood": 3,
+      "impact": 5,
+      "inherent_risk": 15,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Remove the service account from privileged groups and grant only the specific rights it needs.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "7; 8",
+      "cis": "5; 6"
+    },
+    {
+      "risk_id": "R-IAM-007",
+      "finding_id": "IAM-007",
+      "title": "Service account is a member of a privileged group",
+      "likelihood": 3,
+      "impact": 5,
+      "inherent_risk": 15,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Remove the service account from privileged groups and grant only the specific rights it needs.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "7; 8",
+      "cis": "5; 6"
+    },
+    {
+      "risk_id": "R-IAM-015",
+      "finding_id": "IAM-015",
+      "title": "AWS IAM privilege-escalation path",
+      "likelihood": 3,
+      "impact": 5,
+      "inherent_risk": 15,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "7",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-IAM-016",
+      "finding_id": "IAM-016",
+      "title": "AWS IAM privilege-escalation path",
+      "likelihood": 3,
+      "impact": 5,
+      "inherent_risk": 15,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "7",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-IAM-018",
+      "finding_id": "IAM-018",
+      "title": "AWS IAM privilege-escalation path",
+      "likelihood": 3,
+      "impact": 5,
+      "inherent_risk": 15,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "7",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-IAM-001",
+      "finding_id": "IAM-001",
+      "title": "Separation-of-duties conflict: Payments-Initiate + Payments-Approve",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Remove one of the conflicting roles or add a compensating approval control owned by a different person.",
+      "nist_csf": "PR.AA; GV.RR",
+      "pci_dss": "7",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-IAM-003",
+      "finding_id": "IAM-003",
+      "title": "Service account allows interactive logon",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Deny interactive and RDP logon for service accounts by policy, or migrate to group Managed Service Accounts.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "8",
+      "cis": "5"
+    },
+    {
+      "risk_id": "R-IAM-010",
+      "finding_id": "IAM-010",
+      "title": "Stale privileged accounts (no logon in 90+ days)",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Disable stale privileged accounts immediately and add them to the quarterly access review.",
+      "nist_csf": "PR.AA; ID.AM",
+      "pci_dss": "8",
+      "cis": "5"
+    },
+    {
+      "risk_id": "R-LOG-002",
+      "finding_id": "LOG-002",
+      "title": "Stale log feed: ASA branch",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (SIEM Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources.",
+      "nist_csf": "DE.CM",
+      "pci_dss": "10",
+      "cis": "8"
+    },
+    {
+      "risk_id": "R-DET-001",
+      "finding_id": "DET-001",
+      "title": "Detection blind spot: T1133 External Remote Services",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1133: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-002",
+      "finding_id": "DET-002",
+      "title": "Detection blind spot: T1047 Windows Management Instrumentation",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1047: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-003",
+      "finding_id": "DET-003",
+      "title": "Detection blind spot: T1569.002 Service Execution",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1569.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-004",
+      "finding_id": "DET-004",
+      "title": "Detection blind spot: T1562.001 Disable or Modify Tools",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1562.001: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-005",
+      "finding_id": "DET-005",
+      "title": "Detection blind spot: T1070.001 Clear Windows Event Logs",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1070.001: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-006",
+      "finding_id": "DET-006",
+      "title": "Detection blind spot: T1087.002 Domain Account Discovery",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1087.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-007",
+      "finding_id": "DET-007",
+      "title": "Detection blind spot: T1482 Domain Trust Discovery",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1482: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-008",
+      "finding_id": "DET-008",
+      "title": "Detection blind spot: T1021.002 SMB/Windows Admin Shares",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1021.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-009",
+      "finding_id": "DET-009",
+      "title": "Detection blind spot: T1570 Lateral Tool Transfer",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1570: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-010",
+      "finding_id": "DET-010",
+      "title": "Detection blind spot: T1219 Remote Access Software",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1219: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-011",
+      "finding_id": "DET-011",
+      "title": "Detection blind spot: T1567.002 Exfiltration to Cloud Storage",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1567.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-012",
+      "finding_id": "DET-012",
+      "title": "Detection blind spot: T1486 Data Encrypted for Impact",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1486: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-013",
+      "finding_id": "DET-013",
+      "title": "Detection blind spot: T1490 Inhibit System Recovery",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1490: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-014",
+      "finding_id": "DET-014",
+      "title": "Detection blind spot: T1489 Service Stop",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build and test a detection for T1489: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-IAM-009",
+      "finding_id": "IAM-009",
+      "title": "User accounts without MFA",
+      "likelihood": 4,
+      "impact": 3,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Require MFA for all users, starting with remote access, email and cardholder-data-environment access.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "8",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-IAM-012",
+      "finding_id": "IAM-012",
+      "title": "Domain Admins group sprawl",
+      "likelihood": 3,
+      "impact": 4,
+      "inherent_risk": 12,
+      "rating": "high",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Reduce Domain Admins to break-glass and tier-0 operators, use just-in-time elevation (PIM/PAM) for everyone else.",
+      "nist_csf": "PR.AA; GV.RR",
+      "pci_dss": "7",
+      "cis": "5; 6"
+    },
+    {
+      "risk_id": "R-FW-003",
+      "finding_id": "FW-003",
+      "title": "Permit rule with traffic logging disabled",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Enable traffic logging on all permit rules and forward logs to the SIEM.",
+      "nist_csf": "DE.CM; PR.PS",
+      "pci_dss": "10",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-FW-007",
+      "finding_id": "FW-007",
+      "title": "Permit rule with traffic logging disabled",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Enable traffic logging on all permit rules and forward logs to the SIEM.",
+      "nist_csf": "DE.CM; PR.PS",
+      "pci_dss": "10",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-FW-010",
+      "finding_id": "FW-010",
+      "title": "Shadowed rule: never matches and its action conflicts with the rule above it",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Reorder or remove the rule after confirming the intended behaviour with the rule owner.",
+      "nist_csf": "PR.IR; PR.PS",
+      "pci_dss": "1",
+      "cis": "4; 12"
+    },
+    {
+      "risk_id": "R-FW-013",
+      "finding_id": "FW-013",
+      "title": "Shadowed rule: never matches and its action conflicts with the rule above it",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Reorder or remove the rule after confirming the intended behaviour with the rule owner.",
+      "nist_csf": "PR.IR; PR.PS",
+      "pci_dss": "1",
+      "cis": "4; 12"
+    },
+    {
+      "risk_id": "R-LOG-003",
+      "finding_id": "LOG-003",
+      "title": "Stale log feed: Domain controller 2",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Security Operations (SIEM Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources.",
+      "nist_csf": "DE.CM",
+      "pci_dss": "10",
+      "cis": "8"
+    },
+    {
+      "risk_id": "R-FW-004",
+      "finding_id": "FW-004",
+      "title": "Overly broad source range in permit rule",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Narrow the source to the specific hosts or subnets that need this flow.",
+      "nist_csf": "PR.IR",
+      "pci_dss": "1",
+      "cis": "12"
+    },
+    {
+      "risk_id": "R-IAM-014",
+      "finding_id": "IAM-014",
+      "title": "AWS service-wide wildcard permissions",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Scope actions and resources to what the workload uses.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "7",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-IAM-017",
+      "finding_id": "IAM-017",
+      "title": "AWS service-wide wildcard permissions",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Scope actions and resources to what the workload uses.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "7",
+      "cis": "6"
+    },
+    {
+      "risk_id": "R-DET-015",
+      "finding_id": "DET-015",
+      "title": "Low detection coverage in 8 of 12 ATT&CK tactics",
+      "likelihood": 3,
+      "impact": 3,
+      "inherent_risk": 9,
+      "rating": "medium",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Build a detection engineering roadmap that raises every tactic above one-third coverage, starting with the tactics used by the threat profile.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-DET-016",
+      "finding_id": "DET-016",
+      "title": "Detection rules deployed but disabled",
+      "likelihood": 2,
+      "impact": 3,
+      "inherent_risk": 6,
+      "rating": "medium",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Review each disabled rule: tune and re-enable it or formally retire it with a documented reason.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-IAM-011",
+      "finding_id": "IAM-011",
+      "title": "Stale user accounts (no logon in 90+ days)",
+      "likelihood": 3,
+      "impact": 2,
+      "inherent_risk": 6,
+      "rating": "medium",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Automate disabling of accounts inactive for 90 days through the joiner-mover-leaver process.",
+      "nist_csf": "PR.AA; ID.AM",
+      "pci_dss": "8",
+      "cis": "5"
+    },
+    {
+      "risk_id": "R-LOG-004",
+      "finding_id": "LOG-004",
+      "title": "Stale log feed: Web proxy",
+      "likelihood": 2,
+      "impact": 3,
+      "inherent_risk": 6,
+      "rating": "medium",
+      "owner": "Security Operations (SIEM Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources.",
+      "nist_csf": "DE.CM",
+      "pci_dss": "10",
+      "cis": "8"
+    },
+    {
+      "risk_id": "R-IAM-005",
+      "finding_id": "IAM-005",
+      "title": "Service account password never expires",
+      "likelihood": 2,
+      "impact": 3,
+      "inherent_risk": 6,
+      "rating": "medium",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Rotate the credential and move to gMSA or a vaulted credential with automatic rotation.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "8",
+      "cis": "5"
+    },
+    {
+      "risk_id": "R-IAM-006",
+      "finding_id": "IAM-006",
+      "title": "Service account password never expires",
+      "likelihood": 2,
+      "impact": 3,
+      "inherent_risk": 6,
+      "rating": "medium",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Rotate the credential and move to gMSA or a vaulted credential with automatic rotation.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "8",
+      "cis": "5"
+    },
+    {
+      "risk_id": "R-DET-017",
+      "finding_id": "DET-017",
+      "title": "Detections without ATT&CK mapping",
+      "likelihood": 2,
+      "impact": 2,
+      "inherent_risk": 4,
+      "rating": "low",
+      "owner": "Security Operations (Detection Engineering)",
+      "treatment": "Mitigate",
+      "remediation": "Tag every detection with ATT&CK technique ids so coverage can be measured and reported.",
+      "nist_csf": "DE.CM; DE.AE",
+      "pci_dss": "10; 11",
+      "cis": "8; 13"
+    },
+    {
+      "risk_id": "R-FW-014",
+      "finding_id": "FW-014",
+      "title": "Enabled rule with zero hits",
+      "likelihood": 2,
+      "impact": 2,
+      "inherent_risk": 4,
+      "rating": "low",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Confirm with the rule owner and disable or remove unused rules during the next change window.",
+      "nist_csf": "ID.AM; PR.PS",
+      "pci_dss": "1",
+      "cis": "4"
+    },
+    {
+      "risk_id": "R-FW-015",
+      "finding_id": "FW-015",
+      "title": "Enabled rule with zero hits",
+      "likelihood": 2,
+      "impact": 2,
+      "inherent_risk": 4,
+      "rating": "low",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Confirm with the rule owner and disable or remove unused rules during the next change window.",
+      "nist_csf": "ID.AM; PR.PS",
+      "pci_dss": "1",
+      "cis": "4"
+    },
+    {
+      "risk_id": "R-IAM-002",
+      "finding_id": "IAM-002",
+      "title": "User password set to never expire",
+      "likelihood": 2,
+      "impact": 2,
+      "inherent_risk": 4,
+      "rating": "low",
+      "owner": "Identity & Access Management",
+      "treatment": "Mitigate",
+      "remediation": "Clear the flag and rely on MFA plus breached-password screening.",
+      "nist_csf": "PR.AA",
+      "pci_dss": "8",
+      "cis": "5"
+    },
+    {
+      "risk_id": "R-FW-005",
+      "finding_id": "FW-005",
+      "title": "High-risk services reachable from the internet: SSH",
+      "likelihood": 1,
+      "impact": 3,
+      "inherent_risk": 3,
+      "rating": "low",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers.",
+      "nist_csf": "PR.IR; PR.PS; ID.RA",
+      "pci_dss": "1",
+      "cis": "4; 12; 13"
+    },
+    {
+      "risk_id": "R-FW-009",
+      "finding_id": "FW-009",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "likelihood": 1,
+      "impact": 2,
+      "inherent_risk": 2,
+      "rating": "low",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Remove the redundant rule to simplify the rule base.",
+      "nist_csf": "PR.IR; PR.PS",
+      "pci_dss": "1",
+      "cis": "4; 12"
+    },
+    {
+      "risk_id": "R-FW-011",
+      "finding_id": "FW-011",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "likelihood": 1,
+      "impact": 2,
+      "inherent_risk": 2,
+      "rating": "low",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Remove the redundant rule to simplify the rule base.",
+      "nist_csf": "PR.IR; PR.PS",
+      "pci_dss": "1",
+      "cis": "4; 12"
+    },
+    {
+      "risk_id": "R-FW-012",
+      "finding_id": "FW-012",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "likelihood": 1,
+      "impact": 2,
+      "inherent_risk": 2,
+      "rating": "low",
+      "owner": "Network Security",
+      "treatment": "Mitigate",
+      "remediation": "Remove the redundant rule to simplify the rule base.",
+      "nist_csf": "PR.IR; PR.PS",
+      "pci_dss": "1",
+      "cis": "4; 12"
+    }
+  ],
+  "roadmap": [
+    {
+      "wave": "30 days",
+      "finding_id": "FW-002",
+      "title": "High-risk services reachable from the internet: RDP",
+      "risk": 25,
+      "rating": "critical",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Network Security",
+      "action": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "FW-006",
+      "title": "Permit-any rule (any source, any destination, any service)",
+      "risk": 25,
+      "rating": "critical",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Network Security",
+      "action": "Replace with explicit allow rules for required flows and end the policy with an explicit deny-all with logging."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "FW-008",
+      "title": "High-risk services reachable from the internet: MySQL",
+      "risk": 25,
+      "rating": "critical",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Network Security",
+      "action": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "FW-001",
+      "title": "High-risk services reachable from the internet: Telnet",
+      "risk": 20,
+      "rating": "critical",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Network Security",
+      "action": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-008",
+      "title": "Privileged accounts without MFA",
+      "risk": 20,
+      "rating": "critical",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Identity & Access Management",
+      "action": "Enforce phishing-resistant MFA (FIDO2 or certificate-based) for every privileged account through Conditional Access."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-013",
+      "title": "AWS principal with full administrator wildcard (Action * on Resource *)",
+      "risk": 20,
+      "rating": "critical",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Replace with least-privilege policies generated from CloudTrail activity (IAM Access Analyzer) and reserve admin for a break-glass role with MFA."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "LOG-001",
+      "title": "Critical log source not onboarded: DNS query logs",
+      "risk": 16,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (SIEM Engineering)",
+      "action": "Onboard dns query logs to the SIEM, set retention to at least 12 months (PCI DSS 10.5.1) and add a feed-health alert."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-004",
+      "title": "Service account is a member of a privileged group",
+      "risk": 15,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Remove the service account from privileged groups and grant only the specific rights it needs."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-007",
+      "title": "Service account is a member of a privileged group",
+      "risk": 15,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Remove the service account from privileged groups and grant only the specific rights it needs."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-015",
+      "title": "AWS IAM privilege-escalation path",
+      "risk": 15,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-016",
+      "title": "AWS IAM privilege-escalation path",
+      "risk": 15,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-018",
+      "title": "AWS IAM privilege-escalation path",
+      "risk": 15,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-001",
+      "title": "Separation-of-duties conflict: Payments-Initiate + Payments-Approve",
+      "risk": 12,
+      "rating": "high",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Identity & Access Management",
+      "action": "Remove one of the conflicting roles or add a compensating approval control owned by a different person."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-003",
+      "title": "Service account allows interactive logon",
+      "risk": 12,
+      "rating": "high",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Identity & Access Management",
+      "action": "Deny interactive and RDP logon for service accounts by policy, or migrate to group Managed Service Accounts."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "IAM-010",
+      "title": "Stale privileged accounts (no logon in 90+ days)",
+      "risk": 12,
+      "rating": "high",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Identity & Access Management",
+      "action": "Disable stale privileged accounts immediately and add them to the quarterly access review."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "LOG-002",
+      "title": "Stale log feed: ASA branch",
+      "risk": 12,
+      "rating": "high",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Security Operations (SIEM Engineering)",
+      "action": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "FW-003",
+      "title": "Permit rule with traffic logging disabled",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Network Security",
+      "action": "Enable traffic logging on all permit rules and forward logs to the SIEM."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "FW-007",
+      "title": "Permit rule with traffic logging disabled",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Network Security",
+      "action": "Enable traffic logging on all permit rules and forward logs to the SIEM."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "FW-010",
+      "title": "Shadowed rule: never matches and its action conflicts with the rule above it",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Network Security",
+      "action": "Reorder or remove the rule after confirming the intended behaviour with the rule owner."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "FW-013",
+      "title": "Shadowed rule: never matches and its action conflicts with the rule above it",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Network Security",
+      "action": "Reorder or remove the rule after confirming the intended behaviour with the rule owner."
+    },
+    {
+      "wave": "30 days",
+      "finding_id": "LOG-003",
+      "title": "Stale log feed: Domain controller 2",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Security Operations (SIEM Engineering)",
+      "action": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-001",
+      "title": "Detection blind spot: T1133 External Remote Services",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1133: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-002",
+      "title": "Detection blind spot: T1047 Windows Management Instrumentation",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1047: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-003",
+      "title": "Detection blind spot: T1569.002 Service Execution",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1569.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-004",
+      "title": "Detection blind spot: T1562.001 Disable or Modify Tools",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1562.001: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-005",
+      "title": "Detection blind spot: T1070.001 Clear Windows Event Logs",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1070.001: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-006",
+      "title": "Detection blind spot: T1087.002 Domain Account Discovery",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1087.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-007",
+      "title": "Detection blind spot: T1482 Domain Trust Discovery",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1482: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-008",
+      "title": "Detection blind spot: T1021.002 SMB/Windows Admin Shares",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1021.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-009",
+      "title": "Detection blind spot: T1570 Lateral Tool Transfer",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1570: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-010",
+      "title": "Detection blind spot: T1219 Remote Access Software",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1219: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-011",
+      "title": "Detection blind spot: T1567.002 Exfiltration to Cloud Storage",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1567.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-012",
+      "title": "Detection blind spot: T1486 Data Encrypted for Impact",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1486: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-013",
+      "title": "Detection blind spot: T1490 Inhibit System Recovery",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1490: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-014",
+      "title": "Detection blind spot: T1489 Service Stop",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build and test a detection for T1489: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "IAM-009",
+      "title": "User accounts without MFA",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Require MFA for all users, starting with remote access, email and cardholder-data-environment access."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "IAM-012",
+      "title": "Domain Admins group sprawl",
+      "risk": 12,
+      "rating": "high",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Reduce Domain Admins to break-glass and tier-0 operators, use just-in-time elevation (PIM/PAM) for everyone else."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "FW-004",
+      "title": "Overly broad source range in permit rule",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Network Security",
+      "action": "Narrow the source to the specific hosts or subnets that need this flow."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "IAM-014",
+      "title": "AWS service-wide wildcard permissions",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Scope actions and resources to what the workload uses."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "IAM-017",
+      "title": "AWS service-wide wildcard permissions",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Scope actions and resources to what the workload uses."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-015",
+      "title": "Low detection coverage in 8 of 12 ATT&CK tactics",
+      "risk": 9,
+      "rating": "medium",
+      "effort": "high",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Build a detection engineering roadmap that raises every tactic above one-third coverage, starting with the tactics used by the threat profile."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-016",
+      "title": "Detection rules deployed but disabled",
+      "risk": 6,
+      "rating": "medium",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Review each disabled rule: tune and re-enable it or formally retire it with a documented reason."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "IAM-011",
+      "title": "Stale user accounts (no logon in 90+ days)",
+      "risk": 6,
+      "rating": "medium",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Identity & Access Management",
+      "action": "Automate disabling of accounts inactive for 90 days through the joiner-mover-leaver process."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "LOG-004",
+      "title": "Stale log feed: Web proxy",
+      "risk": 6,
+      "rating": "medium",
+      "effort": "low",
+      "quick_win": true,
+      "owner": "Security Operations (SIEM Engineering)",
+      "action": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "DET-017",
+      "title": "Detections without ATT&CK mapping",
+      "risk": 4,
+      "rating": "low",
+      "effort": "low",
+      "quick_win": false,
+      "owner": "Security Operations (Detection Engineering)",
+      "action": "Tag every detection with ATT&CK technique ids so coverage can be measured and reported."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "FW-014",
+      "title": "Enabled rule with zero hits",
+      "risk": 4,
+      "rating": "low",
+      "effort": "low",
+      "quick_win": false,
+      "owner": "Network Security",
+      "action": "Confirm with the rule owner and disable or remove unused rules during the next change window."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "FW-015",
+      "title": "Enabled rule with zero hits",
+      "risk": 4,
+      "rating": "low",
+      "effort": "low",
+      "quick_win": false,
+      "owner": "Network Security",
+      "action": "Confirm with the rule owner and disable or remove unused rules during the next change window."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "IAM-002",
+      "title": "User password set to never expire",
+      "risk": 4,
+      "rating": "low",
+      "effort": "low",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Clear the flag and rely on MFA plus breached-password screening."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "FW-005",
+      "title": "High-risk services reachable from the internet: SSH",
+      "risk": 3,
+      "rating": "low",
+      "effort": "low",
+      "quick_win": false,
+      "owner": "Network Security",
+      "action": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "FW-009",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "risk": 2,
+      "rating": "low",
+      "effort": "low",
+      "quick_win": false,
+      "owner": "Network Security",
+      "action": "Remove the redundant rule to simplify the rule base."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "FW-011",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "risk": 2,
+      "rating": "low",
+      "effort": "low",
+      "quick_win": false,
+      "owner": "Network Security",
+      "action": "Remove the redundant rule to simplify the rule base."
+    },
+    {
+      "wave": "60 days",
+      "finding_id": "FW-012",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "risk": 2,
+      "rating": "low",
+      "effort": "low",
+      "quick_win": false,
+      "owner": "Network Security",
+      "action": "Remove the redundant rule to simplify the rule base."
+    },
+    {
+      "wave": "90 days",
+      "finding_id": "IAM-005",
+      "title": "Service account password never expires",
+      "risk": 6,
+      "rating": "medium",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Rotate the credential and move to gMSA or a vaulted credential with automatic rotation."
+    },
+    {
+      "wave": "90 days",
+      "finding_id": "IAM-006",
+      "title": "Service account password never expires",
+      "risk": 6,
+      "rating": "medium",
+      "effort": "medium",
+      "quick_win": false,
+      "owner": "Identity & Access Management",
+      "action": "Rotate the credential and move to gMSA or a vaulted credential with automatic rotation."
+    }
+  ],
+  "counts": {
+    "critical": 6,
+    "high": 26,
+    "medium": 14,
+    "low": 8
+  },
+  "findings": [
+    {
+      "id": "FW-002",
+      "analyzer": "firewall",
+      "title": "High-risk services reachable from the internet: RDP",
+      "likelihood": 5,
+      "impact": 5,
+      "evidence": "fgt-edge-01 rule 3 (vendor-rdp-support): wan1 -> lan, src=all, dst=jump-hosts, service=RDP exposes RDP (tcp/3389)",
+      "remediation": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS",
+          "ID.RA"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12",
+          "13"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 3 (vendor-rdp-support)"
+      ],
+      "effort": "low",
+      "risk": 25,
+      "severity": "critical"
+    },
+    {
+      "id": "FW-006",
+      "analyzer": "firewall",
+      "title": "Permit-any rule (any source, any destination, any service)",
+      "likelihood": 5,
+      "impact": 5,
+      "evidence": "fgt-edge-01 rule 8 (temp-allow-migration): any -> any, src=any, dst=any, service=any, action=accept",
+      "remediation": "Replace with explicit allow rules for required flows and end the policy with an explicit deny-all with logging.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 8 (temp-allow-migration)"
+      ],
+      "effort": "low",
+      "risk": 25,
+      "severity": "critical"
+    },
+    {
+      "id": "FW-008",
+      "analyzer": "firewall",
+      "title": "High-risk services reachable from the internet: MySQL",
+      "likelihood": 5,
+      "impact": 5,
+      "evidence": "fgt-edge-01 rule 9 (reporting-db-external): wan1 -> dmz, src=all, dst=dmz-mysql, service=MYSQL exposes MySQL (tcp/3306)",
+      "remediation": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS",
+          "ID.RA"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12",
+          "13"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 9 (reporting-db-external)"
+      ],
+      "effort": "low",
+      "risk": 25,
+      "severity": "critical"
+    },
+    {
+      "id": "FW-001",
+      "analyzer": "firewall",
+      "title": "High-risk services reachable from the internet: Telnet",
+      "likelihood": 5,
+      "impact": 4,
+      "evidence": "branch-asa rule 20 (atm-mgmt-telnet): outside -> inside, src=any, dst=10.20.1.1, service=tcp/23 exposes Telnet (tcp/23)",
+      "remediation": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS",
+          "ID.RA"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12",
+          "13"
+        ]
+      },
+      "assets": [
+        "branch-asa rule 20 (atm-mgmt-telnet)"
+      ],
+      "effort": "low",
+      "risk": 20,
+      "severity": "critical"
+    },
+    {
+      "id": "IAM-008",
+      "analyzer": "identity",
+      "title": "Privileged accounts without MFA",
+      "likelihood": 4,
+      "impact": 5,
+      "evidence": "2 privileged account(s) without MFA: b.osei, d.kowalski",
+      "remediation": "Enforce phishing-resistant MFA (FIDO2 or certificate-based) for every privileged account through Conditional Access.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "8"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "b.osei",
+        "d.kowalski"
+      ],
+      "effort": "low",
+      "risk": 20,
+      "severity": "critical"
+    },
+    {
+      "id": "IAM-013",
+      "analyzer": "identity",
+      "title": "AWS principal with full administrator wildcard (Action * on Resource *)",
+      "likelihood": 4,
+      "impact": 5,
+      "evidence": "aws:111122223333 (synthetic) arn:aws:iam::111122223333:user/legacy-deployer: policy AdministratorAccess allows * on *",
+      "remediation": "Replace with least-privilege policies generated from CloudTrail activity (IAM Access Analyzer) and reserve admin for a break-glass role with MFA.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "7"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "arn:aws:iam::111122223333:user/legacy-deployer"
+      ],
+      "effort": "medium",
+      "risk": 20,
+      "severity": "critical"
+    },
+    {
+      "id": "LOG-001",
+      "analyzer": "logsources",
+      "title": "Critical log source not onboarded: DNS query logs",
+      "likelihood": 4,
+      "impact": 4,
+      "evidence": "No 'dns' source in the SIEM inventory of 10 sources.",
+      "remediation": "Onboard dns query logs to the SIEM, set retention to at least 12 months (PCI DSS 10.5.1) and add a feed-health alert.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "ID.AM"
+        ],
+        "PCI DSS": [
+          "10"
+        ],
+        "CIS": [
+          "8"
+        ]
+      },
+      "assets": [
+        "dns"
+      ],
+      "effort": "medium",
+      "risk": 16,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-004",
+      "analyzer": "identity",
+      "title": "Service account is a member of a privileged group",
+      "likelihood": 3,
+      "impact": 5,
+      "evidence": "svc-backup is in Backup Operators",
+      "remediation": "Remove the service account from privileged groups and grant only the specific rights it needs.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "7",
+          "8"
+        ],
+        "CIS": [
+          "5",
+          "6"
+        ]
+      },
+      "assets": [
+        "svc-backup"
+      ],
+      "effort": "medium",
+      "risk": 15,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-007",
+      "analyzer": "identity",
+      "title": "Service account is a member of a privileged group",
+      "likelihood": 3,
+      "impact": 5,
+      "evidence": "svc-scan is in Domain Admins",
+      "remediation": "Remove the service account from privileged groups and grant only the specific rights it needs.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "7",
+          "8"
+        ],
+        "CIS": [
+          "5",
+          "6"
+        ]
+      },
+      "assets": [
+        "svc-scan"
+      ],
+      "effort": "medium",
+      "risk": 15,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-015",
+      "analyzer": "identity",
+      "title": "AWS IAM privilege-escalation path",
+      "likelihood": 3,
+      "impact": 5,
+      "evidence": "aws:111122223333 (synthetic) arn:aws:iam::111122223333:role/ci-deploy can escalate to administrator via: iam:PassRole + ec2:RunInstances (Launch an EC2 instance with a privileged instance profile). Conditions and permission boundaries are not evaluated; confirm in the console.",
+      "remediation": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "7"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "arn:aws:iam::111122223333:role/ci-deploy"
+      ],
+      "effort": "medium",
+      "risk": 15,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-016",
+      "analyzer": "identity",
+      "title": "AWS IAM privilege-escalation path",
+      "likelihood": 3,
+      "impact": 5,
+      "evidence": "aws:111122223333 (synthetic) arn:aws:iam::111122223333:role/lambda-ops can escalate to administrator via: lambda:UpdateFunctionCode (Replace the code of a Lambda that runs with a privileged role). Conditions and permission boundaries are not evaluated; confirm in the console.",
+      "remediation": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "7"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "arn:aws:iam::111122223333:role/lambda-ops"
+      ],
+      "effort": "medium",
+      "risk": 15,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-018",
+      "analyzer": "identity",
+      "title": "AWS IAM privilege-escalation path",
+      "likelihood": 3,
+      "impact": 5,
+      "evidence": "aws:111122223333 (synthetic) arn:aws:iam::111122223333:group/devops can escalate to administrator via: iam:CreatePolicyVersion (Create a new default version of a managed policy with admin rights); iam:SetDefaultPolicyVersion (Switch a managed policy to an older, more permissive version); iam:AttachUserPolicy (Attach AdministratorAccess to a user); iam:AttachRolePolicy (Attach AdministratorAccess to an assumable role); iam:AttachGroupPolicy (Attach AdministratorAccess to a group the principal belongs to); iam:PutUserPolicy (Write an inline admin policy on a user); iam:PutRolePolicy (Write an inline admin policy on a role); iam:PutGroupPolicy (Write an inline admin policy on a group); iam:AddUserToGroup (Add a user to an administrative group); iam:CreateAccessKey (Create access keys for a more privileged user); iam:CreateLoginProfile (Set a console password on a privileged user); iam:UpdateLoginProfile (Reset a privileged user's console password). Conditions and permission boundaries are not evaluated; confirm in the console.",
+      "remediation": "Remove the escalation permissions, restrict iam:PassRole to specific role ARNs, and apply a permission boundary.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "7"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "arn:aws:iam::111122223333:group/devops"
+      ],
+      "effort": "medium",
+      "risk": 15,
+      "severity": "high"
+    },
+    {
+      "id": "DET-001",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1133 External Remote Services",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1133 (External Remote Services, Initial Access), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1133: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1133 External Remote Services"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-002",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1047 Windows Management Instrumentation",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1047 (Windows Management Instrumentation, Execution), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1047: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1047 Windows Management Instrumentation"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-003",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1569.002 Service Execution",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1569.002 (Service Execution, Execution), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1569.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1569.002 Service Execution"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-004",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1562.001 Disable or Modify Tools",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1562.001 (Disable or Modify Tools, Defense Evasion), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1562.001: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1562.001 Disable or Modify Tools"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-005",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1070.001 Clear Windows Event Logs",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1070.001 (Clear Windows Event Logs, Defense Evasion), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1070.001: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1070.001 Clear Windows Event Logs"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-006",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1087.002 Domain Account Discovery",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1087.002 (Domain Account Discovery, Discovery), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1087.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1087.002 Domain Account Discovery"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-007",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1482 Domain Trust Discovery",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1482 (Domain Trust Discovery, Discovery), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1482: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1482 Domain Trust Discovery"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-008",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1021.002 SMB/Windows Admin Shares",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1021.002 (SMB/Windows Admin Shares, Lateral Movement), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1021.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1021.002 SMB/Windows Admin Shares"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-009",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1570 Lateral Tool Transfer",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1570 (Lateral Tool Transfer, Lateral Movement), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1570: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1570 Lateral Tool Transfer"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-010",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1219 Remote Access Software",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1219 (Remote Access Software, Command and Control), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1219: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1219 Remote Access Software"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-011",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1567.002 Exfiltration to Cloud Storage",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1567.002 (Exfiltration to Cloud Storage, Exfiltration), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1567.002: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1567.002 Exfiltration to Cloud Storage"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-012",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1486 Data Encrypted for Impact",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1486 (Data Encrypted for Impact, Impact), a core technique in the 'Human-operated ransomware' threat profile. A matching rule exists but is disabled.",
+      "remediation": "Build and test a detection for T1486: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1486 Data Encrypted for Impact"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-013",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1490 Inhibit System Recovery",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1490 (Inhibit System Recovery, Impact), a core technique in the 'Human-operated ransomware' threat profile. A matching rule exists but is disabled.",
+      "remediation": "Build and test a detection for T1490: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1490 Inhibit System Recovery"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-014",
+      "analyzer": "detection",
+      "title": "Detection blind spot: T1489 Service Stop",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "No enabled detection maps to T1489 (Service Stop, Impact), a core technique in the 'Human-operated ransomware' threat profile.",
+      "remediation": "Build and test a detection for T1489: deploy a Sigma or SIEM rule, validate it with an atomic test, and add it to the detection backlog with an owner.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "T1489 Service Stop"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-001",
+      "analyzer": "identity",
+      "title": "Separation-of-duties conflict: Payments-Initiate + Payments-Approve",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "j.martin holds both Payments-Initiate and Payments-Approve",
+      "remediation": "Remove one of the conflicting roles or add a compensating approval control owned by a different person.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA",
+          "GV.RR"
+        ],
+        "PCI DSS": [
+          "7"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "j.martin"
+      ],
+      "effort": "low",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-003",
+      "analyzer": "identity",
+      "title": "Service account allows interactive logon",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "svc-backup: account_type=service, interactive_logon=true",
+      "remediation": "Deny interactive and RDP logon for service accounts by policy, or migrate to group Managed Service Accounts.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "8"
+        ],
+        "CIS": [
+          "5"
+        ]
+      },
+      "assets": [
+        "svc-backup"
+      ],
+      "effort": "low",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-009",
+      "analyzer": "identity",
+      "title": "User accounts without MFA",
+      "likelihood": 4,
+      "impact": 3,
+      "evidence": "3 of 22 enabled accounts (14%) have no MFA: h.patel, k.okafor, n.tanaka",
+      "remediation": "Require MFA for all users, starting with remote access, email and cardholder-data-environment access.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "8"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "h.patel",
+        "k.okafor",
+        "n.tanaka"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-010",
+      "analyzer": "identity",
+      "title": "Stale privileged accounts (no logon in 90+ days)",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "d.kowalski (last logon 181 days ago)",
+      "remediation": "Disable stale privileged accounts immediately and add them to the quarterly access review.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA",
+          "ID.AM"
+        ],
+        "PCI DSS": [
+          "8"
+        ],
+        "CIS": [
+          "5"
+        ]
+      },
+      "assets": [
+        "d.kowalski"
+      ],
+      "effort": "low",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "IAM-012",
+      "analyzer": "identity",
+      "title": "Domain Admins group sprawl",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "7 enabled Domain Admins (threshold 5): a.chen, b.osei, c.ramirez, d.kowalski, e.nguyen, f.haddad, svc-scan; 8 of 22 enabled accounts hold a privileged group",
+      "remediation": "Reduce Domain Admins to break-glass and tier-0 operators, use just-in-time elevation (PIM/PAM) for everyone else.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA",
+          "GV.RR"
+        ],
+        "PCI DSS": [
+          "7"
+        ],
+        "CIS": [
+          "5",
+          "6"
+        ]
+      },
+      "assets": [
+        "a.chen",
+        "b.osei",
+        "c.ramirez",
+        "d.kowalski",
+        "e.nguyen",
+        "f.haddad",
+        "svc-scan"
+      ],
+      "effort": "medium",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "LOG-002",
+      "analyzer": "logsources",
+      "title": "Stale log feed: ASA branch",
+      "likelihood": 3,
+      "impact": 4,
+      "evidence": "ASA branch (branch-asa) [firewall] silent for 29.8 hours; expected every 5 min (stale after 60 min).",
+      "remediation": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM"
+        ],
+        "PCI DSS": [
+          "10"
+        ],
+        "CIS": [
+          "8"
+        ]
+      },
+      "assets": [
+        "ASA branch (branch-asa)"
+      ],
+      "effort": "low",
+      "risk": 12,
+      "severity": "high"
+    },
+    {
+      "id": "DET-015",
+      "analyzer": "detection",
+      "title": "Low detection coverage in 8 of 12 ATT&CK tactics",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "Tactics below one-third coverage: Persistence 1/6 (17%); Privilege Escalation 0/4 (0%); Defense Evasion 1/7 (14%); Discovery 1/6 (17%); Lateral Movement 1/5 (20%); Collection 0/5 (0%); Exfiltration 0/4 (0%); Impact 0/6 (0%)",
+      "remediation": "Build a detection engineering roadmap that raises every tactic above one-third coverage, starting with the tactics used by the threat profile.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "Persistence",
+        "Privilege Escalation",
+        "Defense Evasion",
+        "Discovery",
+        "Lateral Movement",
+        "Collection",
+        "Exfiltration",
+        "Impact"
+      ],
+      "effort": "high",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "FW-003",
+      "analyzer": "firewall",
+      "title": "Permit rule with traffic logging disabled",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "fgt-edge-01 rule 3 (vendor-rdp-support): action=accept with logging disabled",
+      "remediation": "Enable traffic logging on all permit rules and forward logs to the SIEM.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "10"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 3 (vendor-rdp-support)"
+      ],
+      "effort": "low",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "FW-004",
+      "analyzer": "firewall",
+      "title": "Overly broad source range in permit rule",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "fgt-edge-01 rule 6 (legacy-outbound): source legacy-range spans a /8 or larger",
+      "remediation": "Narrow the source to the specific hosts or subnets that need this flow.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "12"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 6 (legacy-outbound)"
+      ],
+      "effort": "medium",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "FW-007",
+      "analyzer": "firewall",
+      "title": "Permit rule with traffic logging disabled",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "fgt-edge-01 rule 8 (temp-allow-migration): action=accept with logging disabled",
+      "remediation": "Enable traffic logging on all permit rules and forward logs to the SIEM.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "10"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 8 (temp-allow-migration)"
+      ],
+      "effort": "low",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "FW-010",
+      "analyzer": "firewall",
+      "title": "Shadowed rule: never matches and its action conflicts with the rule above it",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "fgt-edge-01 rule 5 (block-jump-to-cde) (deny) is fully covered by fgt-edge-01 rule 4 (app-to-cde-db) (accept) on zones, source, destination and service",
+      "remediation": "Reorder or remove the rule after confirming the intended behaviour with the rule owner.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 5 (block-jump-to-cde)",
+        "fgt-edge-01 rule 4 (app-to-cde-db)"
+      ],
+      "effort": "low",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "FW-013",
+      "analyzer": "firewall",
+      "title": "Shadowed rule: never matches and its action conflicts with the rule above it",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "fgt-edge-01 rule 12 (deny-all) (deny) is fully covered by fgt-edge-01 rule 8 (temp-allow-migration) (accept) on zones, source, destination and service",
+      "remediation": "Reorder or remove the rule after confirming the intended behaviour with the rule owner.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 12 (deny-all)",
+        "fgt-edge-01 rule 8 (temp-allow-migration)"
+      ],
+      "effort": "low",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "IAM-014",
+      "analyzer": "identity",
+      "title": "AWS service-wide wildcard permissions",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "aws:111122223333 (synthetic) arn:aws:iam::111122223333:role/ci-deploy: ec2:Describe*, s3:* on Resource *",
+      "remediation": "Scope actions and resources to what the workload uses.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "7"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "arn:aws:iam::111122223333:role/ci-deploy"
+      ],
+      "effort": "medium",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "IAM-017",
+      "analyzer": "identity",
+      "title": "AWS service-wide wildcard permissions",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "aws:111122223333 (synthetic) arn:aws:iam::111122223333:group/devops: iam:* on Resource *",
+      "remediation": "Scope actions and resources to what the workload uses.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "7"
+        ],
+        "CIS": [
+          "6"
+        ]
+      },
+      "assets": [
+        "arn:aws:iam::111122223333:group/devops"
+      ],
+      "effort": "medium",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "LOG-003",
+      "analyzer": "logsources",
+      "title": "Stale log feed: Domain controller 2",
+      "likelihood": 3,
+      "impact": 3,
+      "evidence": "Domain controller 2 (DC02) [identity] silent for 6.0 hours; expected every 5 min (stale after 60 min).",
+      "remediation": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM"
+        ],
+        "PCI DSS": [
+          "10"
+        ],
+        "CIS": [
+          "8"
+        ]
+      },
+      "assets": [
+        "Domain controller 2 (DC02)"
+      ],
+      "effort": "low",
+      "risk": 9,
+      "severity": "medium"
+    },
+    {
+      "id": "DET-016",
+      "analyzer": "detection",
+      "title": "Detection rules deployed but disabled",
+      "likelihood": 2,
+      "impact": 3,
+      "evidence": "2 disabled rule(s): Ransom Note File Creation (sigma:ransom_note_creation.yml); Endpoint - Shadow Copy Deletion - Rule (splunk:savedsearches.conf)",
+      "remediation": "Review each disabled rule: tune and re-enable it or formally retire it with a documented reason.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "Ransom Note File Creation",
+        "Endpoint - Shadow Copy Deletion - Rule"
+      ],
+      "effort": "low",
+      "risk": 6,
+      "severity": "medium"
+    },
+    {
+      "id": "IAM-005",
+      "analyzer": "identity",
+      "title": "Service account password never expires",
+      "likelihood": 2,
+      "impact": 3,
+      "evidence": "svc-backup: password_never_expires=true",
+      "remediation": "Rotate the credential and move to gMSA or a vaulted credential with automatic rotation.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "8"
+        ],
+        "CIS": [
+          "5"
+        ]
+      },
+      "assets": [
+        "svc-backup"
+      ],
+      "effort": "medium",
+      "risk": 6,
+      "severity": "medium"
+    },
+    {
+      "id": "IAM-006",
+      "analyzer": "identity",
+      "title": "Service account password never expires",
+      "likelihood": 2,
+      "impact": 3,
+      "evidence": "svc-sql: password_never_expires=true",
+      "remediation": "Rotate the credential and move to gMSA or a vaulted credential with automatic rotation.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "8"
+        ],
+        "CIS": [
+          "5"
+        ]
+      },
+      "assets": [
+        "svc-sql"
+      ],
+      "effort": "medium",
+      "risk": 6,
+      "severity": "medium"
+    },
+    {
+      "id": "IAM-011",
+      "analyzer": "identity",
+      "title": "Stale user accounts (no logon in 90+ days)",
+      "likelihood": 3,
+      "impact": 2,
+      "evidence": "l.svensson (last logon 139 days ago); o.brien (never logged on)",
+      "remediation": "Automate disabling of accounts inactive for 90 days through the joiner-mover-leaver process.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA",
+          "ID.AM"
+        ],
+        "PCI DSS": [
+          "8"
+        ],
+        "CIS": [
+          "5"
+        ]
+      },
+      "assets": [
+        "l.svensson",
+        "o.brien"
+      ],
+      "effort": "low",
+      "risk": 6,
+      "severity": "medium"
+    },
+    {
+      "id": "LOG-004",
+      "analyzer": "logsources",
+      "title": "Stale log feed: Web proxy",
+      "likelihood": 2,
+      "impact": 3,
+      "evidence": "Web proxy (proxy-01) [proxy] has never sent events; expected every 15 min (stale after 60 min).",
+      "remediation": "Restore the forwarder or connector, backfill if possible, and add a SIEM health alert for silent sources.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM"
+        ],
+        "PCI DSS": [
+          "10"
+        ],
+        "CIS": [
+          "8"
+        ]
+      },
+      "assets": [
+        "Web proxy (proxy-01)"
+      ],
+      "effort": "low",
+      "risk": 6,
+      "severity": "medium"
+    },
+    {
+      "id": "DET-017",
+      "analyzer": "detection",
+      "title": "Detections without ATT&CK mapping",
+      "likelihood": 2,
+      "impact": 2,
+      "evidence": "1 enabled rule(s) have no ATT&CK technique tag: Rare Domain Contacted By Server",
+      "remediation": "Tag every detection with ATT&CK technique ids so coverage can be measured and reported.",
+      "controls": {
+        "NIST CSF": [
+          "DE.CM",
+          "DE.AE"
+        ],
+        "PCI DSS": [
+          "10",
+          "11"
+        ],
+        "CIS": [
+          "8",
+          "13"
+        ]
+      },
+      "assets": [
+        "Rare Domain Contacted By Server"
+      ],
+      "effort": "low",
+      "risk": 4,
+      "severity": "low"
+    },
+    {
+      "id": "FW-014",
+      "analyzer": "firewall",
+      "title": "Enabled rule with zero hits",
+      "likelihood": 2,
+      "impact": 2,
+      "evidence": "fgt-edge-01 rule 2 (inbound-https-old): hit_count=0 over the review period",
+      "remediation": "Confirm with the rule owner and disable or remove unused rules during the next change window.",
+      "controls": {
+        "NIST CSF": [
+          "ID.AM",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 2 (inbound-https-old)"
+      ],
+      "effort": "low",
+      "risk": 4,
+      "severity": "low"
+    },
+    {
+      "id": "FW-015",
+      "analyzer": "firewall",
+      "title": "Enabled rule with zero hits",
+      "likelihood": 2,
+      "impact": 2,
+      "evidence": "fgt-edge-01 rule 5 (block-jump-to-cde): hit_count=0 over the review period",
+      "remediation": "Confirm with the rule owner and disable or remove unused rules during the next change window.",
+      "controls": {
+        "NIST CSF": [
+          "ID.AM",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 5 (block-jump-to-cde)"
+      ],
+      "effort": "low",
+      "risk": 4,
+      "severity": "low"
+    },
+    {
+      "id": "IAM-002",
+      "analyzer": "identity",
+      "title": "User password set to never expire",
+      "likelihood": 2,
+      "impact": 2,
+      "evidence": "k.okafor: password_never_expires=true",
+      "remediation": "Clear the flag and rely on MFA plus breached-password screening.",
+      "controls": {
+        "NIST CSF": [
+          "PR.AA"
+        ],
+        "PCI DSS": [
+          "8"
+        ],
+        "CIS": [
+          "5"
+        ]
+      },
+      "assets": [
+        "k.okafor"
+      ],
+      "effort": "low",
+      "risk": 4,
+      "severity": "low"
+    },
+    {
+      "id": "FW-005",
+      "analyzer": "firewall",
+      "title": "High-risk services reachable from the internet: SSH",
+      "likelihood": 1,
+      "impact": 3,
+      "evidence": "fgt-edge-01 rule 7 (partner-sftp): wan1 -> dmz, src=partner-acme, dst=sftp-gw, service=SSH exposes SSH (tcp/22) (source-restricted, likelihood reduced)",
+      "remediation": "Remove direct internet exposure. Publish remote access through VPN or a zero-trust access broker with MFA, and restrict database and file-sharing ports to internal application tiers.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS",
+          "ID.RA"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12",
+          "13"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 7 (partner-sftp)"
+      ],
+      "effort": "low",
+      "risk": 3,
+      "severity": "low"
+    },
+    {
+      "id": "FW-009",
+      "analyzer": "firewall",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "likelihood": 1,
+      "impact": 2,
+      "evidence": "fgt-edge-01 rule 2 (inbound-https-old) (accept) is fully covered by fgt-edge-01 rule 1 (inbound-web) (accept) on zones, source, destination and service",
+      "remediation": "Remove the redundant rule to simplify the rule base.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 2 (inbound-https-old)",
+        "fgt-edge-01 rule 1 (inbound-web)"
+      ],
+      "effort": "low",
+      "risk": 2,
+      "severity": "low"
+    },
+    {
+      "id": "FW-011",
+      "analyzer": "firewall",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "likelihood": 1,
+      "impact": 2,
+      "evidence": "fgt-edge-01 rule 9 (reporting-db-external) (accept) is fully covered by fgt-edge-01 rule 8 (temp-allow-migration) (accept) on zones, source, destination and service",
+      "remediation": "Remove the redundant rule to simplify the rule base.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 9 (reporting-db-external)",
+        "fgt-edge-01 rule 8 (temp-allow-migration)"
+      ],
+      "effort": "low",
+      "risk": 2,
+      "severity": "low"
+    },
+    {
+      "id": "FW-012",
+      "analyzer": "firewall",
+      "title": "Redundant rule: fully covered by an earlier rule with the same action",
+      "likelihood": 1,
+      "impact": 2,
+      "evidence": "fgt-edge-01 rule 10 (dns-outbound) (accept) is fully covered by fgt-edge-01 rule 6 (legacy-outbound) (accept) on zones, source, destination and service",
+      "remediation": "Remove the redundant rule to simplify the rule base.",
+      "controls": {
+        "NIST CSF": [
+          "PR.IR",
+          "PR.PS"
+        ],
+        "PCI DSS": [
+          "1"
+        ],
+        "CIS": [
+          "4",
+          "12"
+        ]
+      },
+      "assets": [
+        "fgt-edge-01 rule 10 (dns-outbound)",
+        "fgt-edge-01 rule 6 (legacy-outbound)"
+      ],
+      "effort": "low",
+      "risk": 2,
+      "severity": "low"
+    }
+  ]
+}
